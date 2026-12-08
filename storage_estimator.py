@@ -11,6 +11,6 @@ transfer_minutes = transfer_seconds / 60
  #display labelled utputs
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
-print("Approx. total storage (GB):", total_gb)
+print("Approx. total storage (GB):", round(total_gb, 2), "GB")
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
